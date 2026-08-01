@@ -1,0 +1,17 @@
+{
+  "domain": "northbulb",
+  "name": "NorthBulb (North Connected Home)",
+  "version": "0.2.4",
+  "codeowners": ["@VasatiSmart"],
+  "documentation": "https://github.com/VasatiSmart/northbulb-home-assistant",
+  "issue_tracker": "https://github.com/VasatiSmart/northbulb-home-assistant/issues",
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "bluetooth": [
+    {
+      "local_name": "M_light*",
+      "connectable": true
+    }
+  ],
+  "iot_class": "assumed_state"
+}

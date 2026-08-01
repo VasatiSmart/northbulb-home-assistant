@@ -1,0 +1,67 @@
+{
+  "title": "NorthBulb (North Connected Home)",
+  "config": {
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Add {name}",
+        "description": "Confirm that you want to add {name}. Enter the bulb password; the factory default is 0000.",
+        "data": {
+          "password": "Password"
+        }
+      },
+      "discovery": {
+        "title": "Discover NorthBulb devices",
+        "description": "Home Assistant will run a fresh active Bluetooth scan. Select an unconfigured bulb to add. If no bulbs are found, make sure the bulb is powered on and submit again to rescan.",
+        "data": {
+          "mac": "Discovered bulb"
+        }
+      },
+      "manual": {
+        "title": "Add a NorthBulb manually",
+        "description": "Enter the bulb name, Bluetooth MAC address, and password.",
+        "data": {
+          "name": "Name",
+          "mac": "Bluetooth MAC address",
+          "password": "Password"
+        }
+      },
+      "user": {
+        "title": "Add a NorthBulb"
+      }
+    },
+    "menu": {
+      "user": {
+        "discovery": "Automatic discovery",
+        "manual": "Manual setup"
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to this bulb or find its FFE1 control characteristic. Make sure it is powered on, nearby, and disconnected from the mobile app, then try again.",
+      "invalid_name": "Enter a name for this bulb.",
+      "invalid_mac": "That MAC address is not valid.",
+      "invalid_password": "Use 1-17 ASCII characters for the bulb password.",
+      "no_devices_found": "No unconfigured NorthBulb devices were found. Make sure the bulb is powered on and try the scan again."
+    },
+    "abort": {
+      "discovery_info_missing": "The Bluetooth discovery information expired. Start discovery again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "NorthBulb options",
+        "description": "Update the bulb password, connection retention, and startup behavior. Persistent is fastest but uses one Bluetooth connection slot. The idle timeout is used only with Disconnect after idle. Startup restore reconnects in the background and reapplies HA's saved state.",
+        "data": {
+          "debug": "Enable debug logging",
+          "password": "Bulb password",
+          "connection_mode": "Connection mode",
+          "idle_timeout": "Idle timeout (seconds)",
+          "restore_on_startup": "Restore physical state at startup"
+        }
+      }
+    },
+    "error": {
+      "invalid_password": "Use 1-17 ASCII characters for the bulb password."
+    }
+  }
+}
