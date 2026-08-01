@@ -26,13 +26,11 @@
         }
       },
       "user": {
-        "title": "Add a NorthBulb"
-      }
-    },
-    "menu": {
-      "user": {
-        "discovery": "Automatic discovery",
-        "manual": "Manual setup"
+        "title": "Add a NorthBulb",
+        "menu_options": {
+          "discovery": "Automatic discovery",
+          "manual": "Manual setup"
+        }
       }
     },
     "error": {

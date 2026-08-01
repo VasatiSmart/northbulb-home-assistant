@@ -26,12 +26,6 @@ def _ensure_shutdown_listener(hass: HomeAssistant) -> None:
     data["shutdown_listener_registered"] = True
 
 
-async def async_setup(hass: HomeAssistant, config: dict) -> bool:
-    """Set up the NorthBulb integration from YAML, if present."""
-    _ensure_shutdown_listener(hass)
-    return True
-
-
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Set up a NorthBulb config entry."""
     _ensure_shutdown_listener(hass)
