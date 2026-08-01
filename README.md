@@ -1,5 +1,9 @@
 # NorthBulb / North Connected Home for Home Assistant
 
+[![Tests](https://github.com/VasatiSmart/northbulb-home-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/VasatiSmart/northbulb-home-assistant/actions/workflows/tests.yml)
+[![HACS and Hassfest validation](https://github.com/VasatiSmart/northbulb-home-assistant/actions/workflows/validate.yml/badge.svg)](https://github.com/VasatiSmart/northbulb-home-assistant/actions/workflows/validate.yml)
+[![License: GPL v3 or later](https://img.shields.io/badge/License-GPLv3%2B-blue.svg)](LICENSE)
+
 Custom Home Assistant integration for NORTHbulb Bluetooth bulbs sold for use
 with the **North Connected Home** Android app. It communicates locally over
 Bluetooth Low Energy (BLE) and does not require the mobile app or a cloud
